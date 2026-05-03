@@ -53,4 +53,4 @@ Crop diseases cause billions in losses yearly.
 This tool gives instant diagnosis — no expert needed.
 
 ## 👨‍💻 Author
-Your Name — 6th Semester ML Project
+Ali Abdullah — 6th Semester ML Project
